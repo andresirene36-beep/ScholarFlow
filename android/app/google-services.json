@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307576356554",
+    "project_id": "scholarflow-354f8",
+    "storage_bucket": "scholarflow-354f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307576356554:android:2e1e4d071297ff10a33e33",
+        "android_client_info": {
+          "package_name": "com.example.students_workflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCk-lIUIdmVddxjbY1nFVAEFvPB0lPkWQY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
